@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+runs/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+stage/
+packaging/arch/src/
+packaging/arch/pkg/
+packaging/arch/aetherterm/
+packaging/arch/*.pkg.tar.*
+firebase-service-account*.json

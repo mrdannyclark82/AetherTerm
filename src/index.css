@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Circuit-cat blues. The old purple scale now follows the cat. */
+@theme {
+  --color-purple-100: #e7f7ff;
+  --color-purple-200: #c5ecff;
+  --color-purple-300: #8fd9ff;
+  --color-purple-400: #5ac8ff;
+  --color-purple-500: #2eb6ff;
+  --color-purple-600: #1496e0;
+  --color-purple-700: #0e74b0;
+  --color-purple-800: #0d4e78;
+  --color-purple-900: #0c314c;
+  --color-purple-950: #071018;
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 1; text-shadow: 0 0 12px rgba(46, 182, 255, 0.8); }
+  50% { opacity: 0.6; text-shadow: 0 0 4px rgba(46, 182, 255, 0.3); }
+}
+
+.ascii-front {
+  color: #2eb6ff;
+  animation: breathe 3s ease-in-out infinite;
+}
+
+.ascii-shadow {
+  color: #06b6d4; /* cyan-500 */
+}
+
+[data-testid="room-chat"],
+#terminal-history {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+[data-testid="room-chat"] {
+  scrollbar-color: #155e75 #000;
+}
+[data-testid="room-chat"] ::-webkit-scrollbar {
+  width: 8px;
+}
+[data-testid="room-chat"] ::-webkit-scrollbar-track {
+  background: #000;
+}
+[data-testid="room-chat"] ::-webkit-scrollbar-thumb {
+  background: #155e75;
+  border-radius: 8px;
+}
